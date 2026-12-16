@@ -14,7 +14,7 @@ skip_render: true
 </dl>
 
 <dl>
-	<dt><h2>What do I do?</h2></dt>
+	<dt><h2>Past Projects</h2></dt>
 	<dd>
 		<div class="project">
 			<h4><a href="https://github.com/apearson/southern-company-api" target="_blank">Southern Company API</a></h4>
