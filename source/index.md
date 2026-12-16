@@ -20,6 +20,10 @@ skip_render: true
 			<h4><a href="https://github.com/apearson/southern-company-api" target="_blank">Southern Company API</a></h4>
 			A Node.js Library to access utility data from Southern Company power utilities (Alabama Power, Georgia Power, Mississippi Power)
 		</div>
+		<div class="project">
+			<h4><a href="https://github.com/apearson/insteon-plm" target="_blank">Insteon PLM</a></h4>
+			A TypeScript/JavaScript library for the Insteon PowerLinc Modem family of devices, and Node-RED nodes for the Insteon ecosystem.
+		</div>
 	</dd>
 </dl>
 
