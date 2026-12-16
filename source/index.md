@@ -7,7 +7,7 @@ skip_render: true
 <dl>
 	<dt><h2>Who am I?</h2></dt>
 	<dd>
-		I am a Software Developer specialized in web technologies and computer networks. I have over a decade of experience in web development using the latest technology while maintaining compatibility with older systems.<br/><br/>
+		I am a Software Developer specialized in web technologies and computer networks. I have over a decade of experience in software development using the latest technology while maintaining compatibility with older systems.<br/><br/>
 		I studied Computer Science at The University of Alabama at Birmingham. In previous positions I also developed applications using the latest technologies to retrieve data from remote device monitors and secure that data during both transit and while at rest.<br/><br/>
 		In my free time, I work on projects, mostly in home automation.
 	</dd>
