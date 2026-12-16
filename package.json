@@ -9,17 +9,13 @@
     "rebuild": "npm run clean && npm run build",
     "clean": "rm -rf public dist .cache db.json",
     "gen": "hexo generate -w",
-    "build:scripts": "esbuild ./src/scripts/main.ts --bundle --sourcemap --minify --target=es6 --outdir=./public/dist"
+    "build:scripts": "node -e \"console.log('No client bundle')\""
   },
   "hexo": {
     "version": "6.3.0"
   },
   "dependencies": {
-    "chart.js": "^4.4.0",
-    "chartjs-adapter-date-fns": "^3.0.0",
-    "date-fns": "^2.30.0",
     "encoding": "^0.1.12",
-    "esbuild": "^0.19.5",
     "hexo": "^6.3.0",
     "hexo-generator-archive": "^2.0.0",
     "hexo-generator-category": "^2.0.0",
@@ -30,8 +26,5 @@
     "hexo-renderer-stylus": "^3.0.0",
     "hexo-server": "^3.0.0",
     "node-fetch": "^3.3.2"
-  },
-  "devDependencies": {
-    "@types/chart.js": "^2.9.39"
   }
 }

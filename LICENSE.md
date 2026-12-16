@@ -1,1 +1,1 @@
-© 2018 John Andrew Tyler Pearson
+© 2026 John Andrew Tyler Pearson

@@ -8,8 +8,8 @@ skip_render: true
 	<dt><h2>Who am I?</h2></dt>
 	<dd>
 		I am a Software Developer specialized in web technologies and computer networks. I have over 9 years of experience in web development using the latest technology while maintaining compatibility with older systems.<br/><br/>
-		I studied Computer Science at The University of Alabama at Birmingham. While there I acted as the chair for the local Association of Computing Machinery and as acting chair developed the chapter’s membership from 15 members to over 50 members. In previous positions I also developed applications using the latest technologies to retrieve data from remote device monitors and secure that data during both transit and while at rest.<br/><br/>
-		In my free time, I work on projects most in home automation.
+		I studied Computer Science at The University of Alabama at Birmingham. In previous positions I also developed applications using the latest technologies to retrieve data from remote device monitors and secure that data during both transit and while at rest.<br/><br/>
+		In my free time, I work on projects, mostly in home automation.
 	</dd>
 </dl>
 
@@ -29,14 +29,3 @@ skip_render: true
 		I strive to build an easier life for both myself and for others.  Automation is a key part of this vision as it frees up physical and intellectual time.
 	</dd>
 </dl>
-
-<dl>
-	<dt><h2>Project Example:</h2></dt>
-	<dd>
-		This is the monthly power usage from my apartment using the <a href="https://github.com/apearson/southern-company-api" target="_blank">Southern Company API</a> project.
-		<canvas>Demo Chart</canvas>
-	</dd>
-</dl>
-
-<!-- Scripts -->
-<script async src="/dist/main.js"></script>

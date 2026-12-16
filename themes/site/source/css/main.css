@@ -40,7 +40,6 @@ body{
 	grid-row-gap: 10px;
 	grid-template-areas:
 			"nav"
-			"aside"
 			"main"
 			"footer";
 
@@ -123,35 +122,6 @@ nav > #links{
 	align-items: flex-end;
 }
 
-/* Blog Aside */
-aside{
-	/* Resetting styles */
-	text-align: initial;
-
-	/* Grid Metadata */
-	grid-area: aside;
-
-	/* Layout */
-	padding: 5px 15px;
-}
-aside > h2{
-	/* Centering Header */
-	text-align: center;
-}
-aside > a{
-	/* Centering Footer */
-	display: block;
-	text-align: center;
-	padding: 10px 0px;
-}
-aside ul{
-	font-size: 95%;
-}
-aside li{
-	/* Padding from each item */
-	padding: 2px 0px;
-}
-
 /* Content */
 main{
 	/* Grid Metadata */
@@ -223,8 +193,6 @@ footer{
 		grid-column-gap: 10px;
 		grid-template-areas:
 			"nav    main"
-			"aside  main"
-			".      main"
 			"footer footer"
 	}
 	body.alert{
@@ -250,19 +218,6 @@ footer{
 		top: 50px;
 	}
 
-	aside{
-		/* Sizing */
-		width: 235px;
-
-		/* Sticky Positioning */
-		position: relative;
-		position: -webkit-sticky;
-		position: sticky;
-
-		/* Position (margin + padding + nav) */
-		/* NOTE: This will only work for screens greater than 768px tall */
-		top: 501px;
-	}
 }
 
 @media(prefers-color-scheme: dark){

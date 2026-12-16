@@ -37,13 +37,9 @@
 	<!-- Title -->
 	<title>
 		<% if(page.title){ %>
-			<%- page.title %>
-		<% } else if(page.archive){ %>
-			Archives
-		<% } else{ %>
-			Blog
+			<%- page.title %> |
 		<% } %>
-		| Andrew Pearson
+		Andrew Pearson
 	</title>
 </head>
 <body>
@@ -56,7 +52,7 @@
 		<p id="description">Software Engineer</p>
 
 		<div id="metadata">
-			<div>Work:</div> <a href="http://www.integrate.com/" target="_blank">Integrate</a>
+			<div>Work:</div> <a href="https://www.ifoodds.com/" target="_blank">iFoodDS</a>
 
 			<div>School:</div> <a href="https://uab.edu/" target="_blank">University of Alabama at Birmingham</a>
 		</div>
@@ -67,9 +63,6 @@
 			</a>
 			<a href="mailto:contact@jatpearson.com">
 				<img width="32" src="/images/brands/email.svg" alt="Email" title="Email"/>
-			</a>
-			<a href="http://www.sarakhoury.com" target="_blank">
-				<img width="32" src="/images/icons/girlfriend.svg" alt="Girlfriend's Website" title="Girlfriend's Website"/>
 			</a>
 			<a href="https://linkedin.com/in/apearsonio" target="_blank">
 				<img width="32" src="/images/brands/linkedin-icon.svg" alt="LinkedIn Profile" title="LinkedIn Profile"/>
@@ -82,24 +75,7 @@
 		<%- body %>
 	</main>
 
-	<!-- Blog Card -->
-	<aside class="paper">
-		<h2><a href="<%= config.index_generator.path %>">Updates & Projects</a></h2>
-
-		<ul>
-			<% for(let i = site.posts.data.length - 1; i >= 0; i--){%>
-				<li>
-					<a href="<%= url_for(site.posts.data[i].path) %>">
-						<%- site.posts.data[i].title %>
-					</a>
-				</li>
-			<% } %>
-		</ul>
-
-		<a href="/archives">Archives</a>
-	</aside>
-
 	<!-- Copyright Row -->
-	<footer>© 2018 John Andrew Tyler Pearson</footer>
+	<footer>© 2026 John Andrew Tyler Pearson</footer>
 </body>
 </html>
